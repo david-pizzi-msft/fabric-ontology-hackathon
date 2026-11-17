@@ -1,0 +1,26 @@
+.venv/
+.env*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*service-account*.json
+diagnostics*.json
+/fabric-product-feedback.md
+*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+runs/
+
+# Keep only the four approved pilot PDFs; other source documents stay local.
+*.pdf
+!/data/documents/Scheme-Effective-Announcement.pdf
+!/data/documents/Peel-Hunt-Consent-Letter-Scheme-Document.pdf
+!/data/documents/Jefferies-Consent-Letter-Scheme-Document.pdf
+!/data/documents/Lazard-Consent-Letter-QFBS-Confirmation-Scheme-Document.pdf

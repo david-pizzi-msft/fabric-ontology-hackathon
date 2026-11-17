@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+  <owl:Ontology rdf:about="https://example.org/fabric-ontology-hackathon">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">noslegal workshop ontology</rdfs:label>
+  </owl:Ontology>
+  <owl:Class rdf:about="https://example.org/fabric-ontology-hackathon#Document">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Document</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A source PDF used for the pilot. Evidence cites a one-based PDF page.</rdfs:comment>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">source document</skos:altLabel>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Document#document_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Document" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">document_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stable identifier for the source document.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Document#filename">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Document" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">filename</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Filename of the source PDF.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Document#pdf_pages">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Document" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pdf_pages</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Number of pages in the source PDF.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Document#sha256">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Document" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sha256</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SHA-256 hash of the source PDF.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PartyRoleEvidence</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A document passage that identifies a party in a role. A quote match does not prove the role or the noslegal classification; results need human review.</rdfs:comment>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">party mention</skos:altLabel>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">role evidence</skos:altLabel>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#evidence_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">evidence_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unique identifier for this evidence item.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#document_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">document_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identifier of the source PDF.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#page">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">page</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">One-based PDF page containing the evidence.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#party_name">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">party_name</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Party name as written in the document.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#role_code">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">role_code</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Candidate noslegal role code.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#role_context">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">role_context</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Summary of the party's role in this document.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#evidence_quote">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">evidence_quote</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Extracted supporting excerpt; may be empty in the fixture.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyRoleEvidence#evidence_verified">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">evidence_verified</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Result of checking the excerpt against extracted page text.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="https://example.org/fabric-ontology-hackathon#NoslegalTerm">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NoslegalTerm</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A selected noslegal taxonomy term, including work types, roles and their ancestors. Terms classify data; they do not themselves establish document facts.</rdfs:comment>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">taxonomy term</skos:altLabel>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">noslegal concept</skos:altLabel>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#version">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">version</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">noslegal taxonomy release version.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#facet">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">facet</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">noslegal facet, such as work_type or role.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#code">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">code</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identifier of the noslegal term.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#name">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">name</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Name of the noslegal term.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#parent_code">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">parent_code</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Code of the broader term; empty for a root.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#definition">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">definition</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Definition supplied by the noslegal source.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#synonyms">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">synonyms</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JSON array of source synonyms and their contexts.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#source">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">source</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL identifying the source taxonomy repository.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/NoslegalTerm#source_sha256">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">source_sha256</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SHA-256 hash of the source facet file.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="https://example.org/fabric-ontology-hackathon#Client">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Client</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A client of the fictional law firm. All client relationships and financial data in the pilot are synthetic, even when real organisation names appear.</rdfs:comment>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">customer</skos:altLabel>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Client#client_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Client" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">client_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stable identifier for the fictional client.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Client#client_name">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Client" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">client_name</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Name of the organisation represented by the client.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="https://example.org/fabric-ontology-hackathon#Matter">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Matter</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A fictional legal matter for one client, classified by a noslegal work-type code.</rdfs:comment>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">legal matter</skos:altLabel>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Matter#matter_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Matter" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">matter_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unique matter identifier.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Matter#client_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Matter" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">client_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identifier of the client for the matter.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Matter#matter_name">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Matter" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">matter_name</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Name of the fictional legal matter.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Matter#work_type_code">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Matter" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">work_type_code</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reviewed noslegal work-type code for the matter.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="https://example.org/fabric-ontology-hackathon#Invoice">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Invoice</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A fictional invoice for a matter, denominated in GBP. As of a reference date, exclude invoices not yet issued; an invoice is outstanding if its payment date is empty or later than that date. It is overdue only if also past its due date.</rdfs:comment>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bill</skos:altLabel>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Invoice#invoice_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">invoice_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unique invoice identifier.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Invoice#matter_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">matter_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identifier of the invoiced matter.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Invoice#amount_pence">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">amount_pence</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Invoice amount in integer GBP pence.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Invoice#currency">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">currency</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Invoice currency; the pilot uses GBP.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Invoice#issued_on">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">issued_on</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Date the invoice was issued.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Invoice#due_on">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">due_on</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Date by which payment is due.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/Invoice#paid_on">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paid_on</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Payment date; empty means no recorded payment.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime" />
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="https://example.org/fabric-ontology-hackathon#PartyClientLink">
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PartyClientLink</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A mapping from a name used in the documents to a fictional client. Similar names alone do not establish identity.</rdfs:comment>
+    <skos:altLabel rdf:datatype="http://www.w3.org/2001/XMLSchema#string">party client crosswalk</skos:altLabel>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyClientLink#party_name">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyClientLink" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">party_name</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Document-side name that the crosswalk resolves.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyClientLink#client_id">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyClientLink" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">client_id</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identifier of the matched client.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/fabric-ontology-hackathon/properties/PartyClientLink#match_basis">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyClientLink" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">match_basis</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Basis for the name match.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#EvidenceFromDocument">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EvidenceFromDocument</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evidence identifies its source document.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#Document" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#EvidenceHasRole">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EvidenceHasRole</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evidence carries a candidate noslegal role classification.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#EvidenceUsesCrosswalk">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyRoleEvidence" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EvidenceUsesCrosswalk</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A document-side name can be resolved through the crosswalk.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#PartyClientLink" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#CrosswalkMapsToClient">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#PartyClientLink" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CrosswalkMapsToClient</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A crosswalk row identifies a client.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#Client" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#MatterForClient">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Matter" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MatterForClient</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A matter belongs to a client.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#Client" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#MatterHasWorkType">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Matter" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MatterHasWorkType</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A matter is classified by a noslegal work type.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#InvoiceForMatter">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#Invoice" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InvoiceForMatter</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An invoice is issued for a matter.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#Matter" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/fabric-ontology-hackathon#TermHasParent">
+    <rdfs:domain rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TermHasParent</rdfs:label>
+    <rdfs:comment rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A taxonomy term can have a broader parent term.</rdfs:comment>
+    <rdfs:range rdf:resource="https://example.org/fabric-ontology-hackathon#NoslegalTerm" />
+  </owl:ObjectProperty>
+</rdf:RDF>

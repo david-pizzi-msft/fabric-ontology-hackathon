@@ -1,0 +1,7 @@
+matter_id,client_id,matter_name,work_type_code
+M001,C001,Adviser engagement review,wkt-tra-1
+M002,C001,Refinancing advice,wkt-fin-1
+M003,C002,Broker engagement review,wkt-tra-1
+M004,C003,Transaction engagement review,wkt-tra
+M005,C004,Unrelated acquisition review,wkt-tra-1
+M006,C005,Portfolio refinancing,wkt-fin-1
